@@ -46,10 +46,10 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### 📈 Contribution Graph
+### 🐍 Contribution Snake
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dangtai-0510&theme=radical&hide_border=false&area=true)
+![Snake](https://raw.githubusercontent.com/dangtai-0510/dangtai-0510/output/snake-pink.svg)
 
 ### ✍️ Dev Quote
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
