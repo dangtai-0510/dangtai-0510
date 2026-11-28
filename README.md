@@ -46,8 +46,10 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### 📊 GitHub Stats :
+### 📈 Contribution Graph
 
-![](https://github-readme-stats.vercel.app/api?username=dangtai-0510&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com?user=dangtai-0510&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dangtai-0510&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dangtai-0510&theme=radical&hide_border=false&area=true)
+
+### ✍️ Dev Quote
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
